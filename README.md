@@ -1,5 +1,9 @@
 # AutoPairingNetwork
 
+![Made by AI](https://img.shields.io/badge/Made%20by-AI-7C3AED) ![License: MIT](https://img.shields.io/badge/License-MIT-blue) ![Arduino & PlatformIO](https://img.shields.io/badge/Arduino%20%7C-PlatformIO-00979D)
+
+> **Note:** This library, its examples, and its documentation were created with AI assistance.
+
 A zero-configuration, deep-sleep-friendly **ESP-NOW & WiFi UDP auto-pairing networking library** for **ESP32**, **ESP8266**, **Arduino WiFi boards** (UNO R4 WiFi, Nano 33 IoT, MKR WiFi 1010, RP2040 Pico W), and **custom transports** (LoRa, nRF24L01, UART/RS-485).
 
 Compatible with both **Arduino IDE** and **PlatformIO**.
