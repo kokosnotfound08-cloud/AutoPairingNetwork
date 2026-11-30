@@ -1,0 +1,150 @@
+#######################################
+# Syntax Coloring Map For AutoPairingNetwork
+#######################################
+
+#######################################
+# Datatypes (KEYWORD1)
+#######################################
+AutoPairingNetwork	KEYWORD1
+apn	KEYWORD1
+Engine	KEYWORD1
+Config	KEYWORD1
+NodeRole	KEYWORD1
+DeliveryStatus	KEYWORD1
+PacketInfo	KEYWORD1
+NodeInfo	KEYWORD1
+UplinkPacket	KEYWORD1
+MailboxEntry	KEYWORD1
+Stats	KEYWORD1
+Telemetry	KEYWORD1
+TelemetryView	KEYWORD1
+DecodedMetric	KEYWORD1
+MetricType	KEYWORD1
+ReadingBuilder	KEYWORD1
+EasyHttpUploader	KEYWORD1
+HomeAssistantMqtt	KEYWORD1
+HomeAssistantMqttBridge	KEYWORD1
+Esp32BackgroundPump	KEYWORD1
+ITransport	KEYWORD1
+CallbackTransport	KEYWORD1
+DualTransport	KEYWORD1
+IStorage	KEYWORD1
+PersistedPairingState	KEYWORD1
+TransportEsp32	KEYWORD1
+StorageEsp32	KEYWORD1
+TransportEsp8266	KEYWORD1
+StorageEsp8266	KEYWORD1
+TransportArduinoUdp	KEYWORD1
+StorageArduinoUdp	KEYWORD1
+
+#######################################
+# Methods and Functions (KEYWORD2)
+#######################################
+beginHub	KEYWORD2
+beginGatewayHub	KEYWORD2
+beginNode	KEYWORD2
+beginSleepyNode	KEYWORD2
+setNetwork	KEYWORD2
+startHub	KEYWORD2
+startGateway	KEYWORD2
+startNode	KEYWORD2
+startSleepy	KEYWORD2
+sleepSeconds	KEYWORD2
+reading	KEYWORD2
+sendAndSleep	KEYWORD2
+sendAndSleepMs	KEYWORD2
+turnOn	KEYWORD2
+turnOff	KEYWORD2
+toggle	KEYWORD2
+setSwitch	KEYWORD2
+sendDisplayText	KEYWORD2
+setValue	KEYWORD2
+setPin	KEYWORD2
+setSleepSeconds	KEYWORD2
+bindPin	KEYWORD2
+allowRemotePinControl	KEYWORD2
+keepAwakeWhenOn	KEYWORD2
+getSwitchState	KEYWORD2
+bindButtonToggle	KEYWORD2
+onSwitch	KEYWORD2
+onText	KEYWORD2
+onValue	KEYWORD2
+onJson	KEYWORD2
+onMetric	KEYWORD2
+everyMs	KEYWORD2
+everySeconds	KEYWORD2
+sendToWebhook	KEYWORD2
+sendToInfluxDB	KEYWORD2
+sendToHomeAssistantWebhook	KEYWORD2
+getSleepOverrideMs	KEYWORD2
+setSleepOverrideMs	KEYWORD2
+connectWiFi	KEYWORD2
+maintainWiFi	KEYWORD2
+isWiFiConnected	KEYWORD2
+startBackgroundTask	KEYWORD2
+stopBackgroundTask	KEYWORD2
+isBackgroundTaskRunning	KEYWORD2
+begin	KEYWORD2
+end	KEYWORD2
+update	KEYWORD2
+pairNow	KEYWORD2
+isPaired	KEYWORD2
+clearPairing	KEYWORD2
+sendData	KEYWORD2
+sendText	KEYWORD2
+sendTelemetry	KEYWORD2
+sendCommand	KEYWORD2
+setUplinkQueueEnabled	KEYWORD2
+uplinkCount	KEYWORD2
+peekUplink	KEYWORD2
+popUplink	KEYWORD2
+dropUplink	KEYWORD2
+clearUplink	KEYWORD2
+isHaMetricDiscovered	KEYWORD2
+markHaMetricDiscovered	KEYWORD2
+parseTelemetry	KEYWORD2
+formatJson	KEYWORD2
+formatJsonBatch	KEYWORD2
+formatInfluxLine	KEYWORD2
+buildStateTopic	KEYWORD2
+buildCommandTopic	KEYWORD2
+buildDiscoveryTopic	KEYWORD2
+buildSensorDiscoveryJson	KEYWORD2
+buildSwitchDiscoveryJson	KEYWORD2
+checkInbox	KEYWORD2
+deepSleep	KEYWORD2
+preventSleep	KEYWORD2
+allowSleep	KEYWORD2
+isSleepPrevented	KEYWORD2
+onData	KEYWORD2
+onCommand	KEYWORD2
+onNodePaired	KEYWORD2
+onPeerEvent	KEYWORD2
+nodeCount	KEYWORD2
+getNodeByIndex	KEYWORD2
+findNodeById	KEYWORD2
+findNodeByName	KEYWORD2
+pendingMailboxCount	KEYWORD2
+clearMailboxFor	KEYWORD2
+getNodeId	KEYWORD2
+getChannel	KEYWORD2
+getStats	KEYWORD2
+resetStats	KEYWORD2
+unpack	KEYWORD2
+fnv1a16	KEYWORD2
+
+#######################################
+# Constants (LITERAL1)
+#######################################
+ROLE_HUB	LITERAL1
+ROLE_NODE	LITERAL1
+ROLE_SLEEPY_NODE	LITERAL1
+DELIVERED_NOW	LITERAL1
+QUEUED_FOR_WAKE	LITERAL1
+FAILED_NOT_PAIRED	LITERAL1
+FAILED_UNREACHABLE	LITERAL1
+FAILED_QUEUE_FULL	LITERAL1
+FAILED_PAYLOAD_TOO_LARGE	LITERAL1
+FAILED_TX_ERROR	LITERAL1
+APN_HUB_NODE_ID	LITERAL1
+APN_BROADCAST_NODE_ID	LITERAL1

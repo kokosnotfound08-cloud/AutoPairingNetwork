@@ -1,0 +1,31 @@
+{
+  "name": "AutoPairingNetwork",
+  "version": "1.0.0",
+  "description": "Zero-config auto-pairing ESP-NOW & WiFi UDP networking library with deep-sleep support, central hub data collection, and remote node control.",
+  "keywords": [
+    "esp-now",
+    "espnow",
+    "esp32",
+    "esp8266",
+    "wifi",
+    "udp",
+    "deep-sleep",
+    "iot",
+    "sensor-network",
+    "auto-pairing"
+  ],
+  "license": "MIT",
+  "homepage": "https://github.com/kokosnotfound08-cloud/AutoPairingNetwork",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/kokosnotfound08-cloud/AutoPairingNetwork.git"
+  },
+  "frameworks": [
+    "arduino"
+  ],
+  "platforms": "*",
+  "headers": "AutoPairingNetwork.h",
+  "build": {
+    "srcDir": "src"
+  }
+}
